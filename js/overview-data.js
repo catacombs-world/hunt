@@ -10,7 +10,7 @@ window.OVERVIEW_DATA = [
   },
   {
     week: 2,
-    title: "Тест связи",
+    title: "Неделя 2",
     subtitle: "Обычная",
     bigBoss: { name: "Нет данных", race: "", icon: null },
     elite350: { name: "Нет данных", race: "", icon: null },
