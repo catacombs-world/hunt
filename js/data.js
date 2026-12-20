@@ -323,7 +323,7 @@ const CATACOMBS_DATA = {
                   ]
                 },
                 {
-                  name: "Бэзур",
+                  name: "Бззур",
                   race: "—",
                   icon: "images/w3_t2_m3.png",
                   gradations: [
@@ -446,7 +446,7 @@ const CATACOMBS_DATA = {
               monsters: [
                 {
                   name: "Фырк",
-                  race: "—",
+                  race: "Дракон",
                   icon: "images/w4_t2_m1.png",
                   gradations: [
                     { hp: 8800, points: 240 },
@@ -459,7 +459,7 @@ const CATACOMBS_DATA = {
                 },
                 {
                   name: "Дракси",
-                  race: "—",
+                  race: "Дракон",
                   icon: "images/w4_t2_m2.png",
                   gradations: [
                     { hp: 9600, points: 200 },
@@ -472,7 +472,7 @@ const CATACOMBS_DATA = {
                 },
                 {
                   name: "Загрих",
-                  race: "—",
+                  race: "Дракон",
                   icon: "images/w4_t2_m3.png",
                   gradations: [
                     { hp: 13000, points: 280 },
