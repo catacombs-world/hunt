@@ -102,7 +102,10 @@ body {
 .week-name { font-weight: 600; font-size: clamp(16px, 1.2vw, 19px); }
 .week-sub { font-size: clamp(13px, 0.95vw, 15px); color: var(--muted); margin-top: 4px; }
 
-.ov-cell { text-align: center; }
+.ov-cell {
+  text-align: center;
+  vertical-align: top;
+}
 
 .ov-entity {
   display: inline-flex;
