@@ -557,36 +557,9 @@ const CATACOMBS_DATA = {
               tier: 1,
               powerRequired: null,
               monsters: [
-                {
-                  name: "Ратуль безумный",
-                  race: "—",
-                  icon: "images/w4_t1_m1.png",
-                  gradations: [
-                    { hp: 280, points: 7 },
-                    null, null, null, null, null
-                  ]
-                },
-                {
-                  name: "Ратуль разрушитель",
-                  race: "—",
-                  icon: "images/w4_t1_m2.png",
-                  gradations: [
-                    null, null,
-                    { hp: 800, points: 16 },
-                    { hp: 1600, points: 29 },
-                    null, null
-                  ]
-                },
-                {
-                  name: "Ратуль гнилец",
-                  race: "—",
-                  icon: "images/w4_t1_m3.png",
-                  gradations: [
-                    null, null,
-                    { hp: 3200, points: 36 },
-                    null, null, null
-                  ]
-                }
+                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
+                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
+                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
               ]
             },
             {
