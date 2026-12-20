@@ -89,7 +89,7 @@ body {
 .overview-table td {
   padding: 16px 18px;
   border-bottom: 1px solid #1d3b44;
-  vertical-align: middle;
+  vertical-align: top;
 }
 
 .overview-table tr:last-child td { border-bottom: none; }
