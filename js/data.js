@@ -310,7 +310,7 @@ const CATACOMBS_DATA = {
                   ]
                 },
                 {
-                  name: "Музэ",
+                  name: "Музз",
                   race: "—",
                   icon: "images/w3_t2_m2.png",
                   gradations: [
