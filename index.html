@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catacombs World — Недели Охоты</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ДЕСКТОПНАЯ ВЕРСИЯ -->
+  <div id="desktopApp" class="desktop-only">
+    <header class="topbar">
+      <div class="brand">
+        <h1>Catacombs World</h1>
+        <span class="subtitle">Справочник недель Охоты</span>
+      </div>
+
+      <div class="controls">
+        <div class="week-tabs" id="weekTabs"></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="overview-card">
+        <div class="overview-scroll">
+          <table class="overview-table">
+            <thead>
+              <tr>
+                <th class="col-week">Неделя</th>
+                <th>Большой босс<br><span>главная награда</span></th>
+                <th>Элитка 350кк</th>
+                <th>Элитка 7.5кк</th>
+                <th>Пушка</th>
+              </tr>
+            </thead>
+            <tbody id="overviewBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="week-header">
+        <div>
+          <h2 id="weekTitle">Неделя 1</h2>
+          <p id="weekSubtitle" class="muted">Обычная Охота</p>
+        </div>
+      </section>
+
+      <div id="tiersContainer" class="tiers"></div>
+    </main>
+  </div>
+
+  <!-- МОБИЛЬНАЯ ВЕРСИЯ -->
+  <div id="mobileApp" class="mobile-only">
+    <header class="m-header">
+      <div class="m-brand">
+        <h1>Catacombs World</h1>
+        <span>Недели Охоты</span>
+      </div>
+      <div class="m-week-bar" id="mWeekBar"></div>
+    </header>
+
+    <main class="m-content" id="mContent"></main>
+  </div>
+
+  <script src="js/overview-data.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
