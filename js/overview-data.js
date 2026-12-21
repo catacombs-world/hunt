@@ -40,8 +40,8 @@ window.OVERVIEW_DATA = [
     title: "Неделя 5",
     subtitle: "Хельгарда Железная",
     bigBoss: { name: "Хельгарда", race: "Гном", icon: "images/w5_bigboss.png" },
-    elite350: { name: "Нет данных", race: "", icon: null },
-    elite75: { name: "Нет данных", race: "", icon: null },
+    elite350: { name: "Драгор", race: "Дракон", icon: "images/w5_elite350.png" },
+    elite75: { name: "Квизариус", race: "Дракон", icon: "images/w5_elite75.png" },
     cannon: { name: "Нет данных", race: "", icon: null }
   },
   {
