@@ -1,14 +1,21 @@
+// Справочник мобов Catacombs World
+// powerRequired — общая мощь колоды для перехода на следующий тир
+// powerExact: false — пометка «не точно»
+// gradations — 6 градаций: { hp: здоровье, points: очки охоты }
+
 const CATACOMBS_DATA = {
   cycles: [
     {
       id: 1,
       name: "Цикл 1",
       weeks: [
+        // ==================== НЕДЕЛЯ 1 ====================
         {
           week: 1,
           type: "hunt",
           name: "Неделя 1",
           tiers: [
+            // --- Тир 1 ---
             {
               tier: 1,
               powerRequired: null,
@@ -23,8 +30,8 @@ const CATACOMBS_DATA = {
                     { hp: 3520, points: 16 },
                     { hp: 7040, points: 29 },
                     { hp: 14080, points: 53 },
-                    { hp: 28160, points: 95 }
-                  ]
+                    { hp: 28160, points: 95 },
+                  ],
                 },
                 {
                   name: "Глим Блестун",
@@ -36,8 +43,8 @@ const CATACOMBS_DATA = {
                     { hp: 1600, points: 29 },
                     { hp: 3200, points: 53 },
                     { hp: 6400, points: 95 },
-                    { hp: 12800, points: 171 }
-                  ]
+                    { hp: 12800, points: 171 },
+                  ],
                 },
                 {
                   name: "Скрим Хитрун",
@@ -49,11 +56,12 @@ const CATACOMBS_DATA = {
                     { hp: 640, points: 23 },
                     { hp: 1280, points: 41 },
                     { hp: 2560, points: 74 },
-                    { hp: 5120, points: 133 }
-                  ]
-                }
-              ]
+                    { hp: 5120, points: 133 },
+                  ],
+                },
+              ],
             },
+            // --- Тир 2 ---
             {
               tier: 2,
               powerRequired: 150000,
@@ -67,8 +75,10 @@ const CATACOMBS_DATA = {
                     { hp: 8000, points: 185 },
                     { hp: 16000, points: 327 },
                     { hp: 32000, points: 577 },
-                    null, null, null
-                  ]
+                    null,
+                    null,
+                    null,
+                  ],
                 },
                 {
                   name: "Морвейн Ар",
@@ -77,8 +87,11 @@ const CATACOMBS_DATA = {
                   gradations: [
                     { hp: 28000, points: 464 },
                     { hp: 57600, points: 820 },
-                    null, null, null, null
-                  ]
+                    null,
+                    null,
+                    null,
+                    null,
+                  ],
                 },
                 {
                   name: "Дрансор",
@@ -90,11 +103,12 @@ const CATACOMBS_DATA = {
                     { hp: 38400, points: 689 },
                     { hp: 76800, points: 1216 },
                     { hp: 153600, points: 2147 },
-                    null
-                  ]
-                }
-              ]
+                    null,
+                  ],
+                },
+              ],
             },
+            // --- Тир 3 ---
             {
               tier: 3,
               powerRequired: 1500000,
@@ -110,8 +124,8 @@ const CATACOMBS_DATA = {
                     { hp: 900000, points: 22248 },
                     { hp: 1800000, points: 36647 },
                     { hp: 3600000, points: 60364 },
-                    { hp: 7200000, points: 99431 }
-                  ]
+                    { hp: 7200000, points: 99431 },
+                  ],
                 },
                 {
                   name: "Тиранс Жёлтоглазый",
@@ -123,8 +137,8 @@ const CATACOMBS_DATA = {
                     { hp: 1100000, points: 18721 },
                     { hp: 2200000, points: 30837 },
                     { hp: 4400000, points: 50794 },
-                    { hp: 8800000, points: 83668 }
-                  ]
+                    { hp: 8800000, points: 83668 },
+                  ],
                 },
                 {
                   name: "Зарек Мрачный",
@@ -136,31 +150,50 @@ const CATACOMBS_DATA = {
                     { hp: 800000, points: 15709 },
                     { hp: 1600000, points: 25876 },
                     null,
-                    { hp: 6400000, points: 70208 }
-                  ]
-                }
-              ]
+                    { hp: 6400000, points: 70208 },
+                  ],
+                },
+              ],
             },
+            // --- Тир 4 ---
             {
               tier: 4,
               powerRequired: null,
               monsters: [
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
-              ]
-            }
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+              ],
+            },
           ],
           eliteHeroes: [],
           bigBosses: [],
           cannons: [],
-          personalBoss: null
+          personalBoss: null,
         },
+
+        // ==================== НЕДЕЛЯ 2 ====================
         {
           week: 2,
           type: "hunt",
           name: "Неделя 2",
           tiers: [
+            // --- Тир 1 ---
             {
               tier: 1,
               powerRequired: null,
@@ -175,8 +208,8 @@ const CATACOMBS_DATA = {
                     { hp: 960, points: 19 },
                     { hp: 1920, points: 35 },
                     { hp: 3840, points: 63 },
-                    { hp: 7680, points: 114 }
-                  ]
+                    { hp: 7680, points: 114 },
+                  ],
                 },
                 {
                   name: "Векс",
@@ -188,8 +221,8 @@ const CATACOMBS_DATA = {
                     { hp: 2080, points: 26 },
                     { hp: 4160, points: 47 },
                     { hp: 8320, points: 84 },
-                    { hp: 16640, points: 152 }
-                  ]
+                    { hp: 16640, points: 152 },
+                  ],
                 },
                 {
                   name: "Сквиз",
@@ -201,51 +234,102 @@ const CATACOMBS_DATA = {
                     { hp: 4160, points: 32 },
                     { hp: 8320, points: 59 },
                     { hp: 16640, points: 106 },
-                    { hp: 33280, points: 190 }
-                  ]
-                }
-              ]
+                    { hp: 33280, points: 190 },
+                  ],
+                },
+              ],
             },
+            // --- Тир 2 ---
             {
               tier: 2,
               powerRequired: 150000,
               powerExact: true,
               monsters: [
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
-              ]
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+              ],
             },
+            // --- Тир 3 ---
             {
               tier: 3,
               powerRequired: 1500000,
               powerExact: false,
               monsters: [
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
-              ]
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+              ],
             },
+            // --- Тир 4 ---
             {
               tier: 4,
               powerRequired: null,
               monsters: [
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
-              ]
-            }
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+              ],
+            },
           ],
           eliteHeroes: [],
           bigBosses: [],
           cannons: [],
-          personalBoss: null
+          personalBoss: null,
         },
+
+        // ==================== НЕДЕЛЯ 3 ====================
         {
           week: 3,
           type: "hunt",
           name: "Неделя 3",
           tiers: [
+            // --- Тир 1 ---
             {
               tier: 1,
               powerRequired: null,
@@ -260,8 +344,8 @@ const CATACOMBS_DATA = {
                     { hp: 800, points: 26 },
                     { hp: 1600, points: 47 },
                     { hp: 3200, points: 84 },
-                    { hp: 6400, points: 152 }
-                  ]
+                    { hp: 6400, points: 152 },
+                  ],
                 },
                 {
                   name: "Буль",
@@ -273,8 +357,8 @@ const CATACOMBS_DATA = {
                     { hp: 4000, points: 39 },
                     { hp: 8000, points: 70 },
                     { hp: 16000, points: 127 },
-                    { hp: 32000, points: 228 }
-                  ]
+                    { hp: 32000, points: 228 },
+                  ],
                 },
                 {
                   name: "Мим",
@@ -286,11 +370,12 @@ const CATACOMBS_DATA = {
                     { hp: 1760, points: 32 },
                     { hp: 3520, points: 59 },
                     { hp: 7040, points: 106 },
-                    { hp: 14400, points: 190 }
-                  ]
-                }
-              ]
+                    { hp: 14400, points: 190 },
+                  ],
+                },
+              ],
             },
+            // --- Тир 2 ---
             {
               tier: 2,
               powerRequired: 150000,
@@ -306,8 +391,8 @@ const CATACOMBS_DATA = {
                     { hp: 33600, points: 779 },
                     { hp: 67200, points: 1376 },
                     { hp: 134400, points: 2428 },
-                    { hp: 268800, points: 4287 }
-                  ]
+                    { hp: 268800, points: 4287 },
+                  ],
                 },
                 {
                   name: "Музз",
@@ -319,8 +404,8 @@ const CATACOMBS_DATA = {
                     { hp: 35200, points: 654 },
                     { hp: 70400, points: 1155 },
                     { hp: 140800, points: 2040 },
-                    { hp: 281600, points: 3601 }
-                  ]
+                    { hp: 281600, points: 3601 },
+                  ],
                 },
                 {
                   name: "Бззур",
@@ -332,11 +417,12 @@ const CATACOMBS_DATA = {
                     { hp: 44000, points: 904 },
                     { hp: 88000, points: 1596 },
                     { hp: 176000, points: 2817 },
-                    { hp: 352000, points: 4973 }
-                  ]
-                }
-              ]
+                    { hp: 352000, points: 4973 },
+                  ],
+                },
+              ],
             },
+            // --- Тир 3 ---
             {
               tier: 3,
               powerRequired: 1500000,
@@ -352,8 +438,8 @@ const CATACOMBS_DATA = {
                     null,
                     { hp: 3120000, points: 44169 },
                     { hp: 6240000, points: 72754 },
-                    null
-                  ]
+                    null,
+                  ],
                 },
                 {
                   name: "Арксион",
@@ -365,8 +451,8 @@ const CATACOMBS_DATA = {
                     null,
                     { hp: 1960000, points: 32178 },
                     { hp: 3920000, points: 53003 },
-                    { hp: 7840000, points: 87305 }
-                  ]
+                    { hp: 7840000, points: 87305 },
+                  ],
                 },
                 {
                   name: "Скорт",
@@ -378,31 +464,50 @@ const CATACOMBS_DATA = {
                     null,
                     { hp: 2080000, points: 38435 },
                     { hp: 4160000, points: 63309 },
-                    null
-                  ]
-                }
-              ]
+                    null,
+                  ],
+                },
+              ],
             },
+            // --- Тир 4 ---
             {
               tier: 4,
               powerRequired: null,
               monsters: [
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
-              ]
-            }
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+              ],
+            },
           ],
           eliteHeroes: [],
           bigBosses: [],
           cannons: [],
-          personalBoss: null
+          personalBoss: null,
         },
+
+        // ==================== НЕДЕЛЯ 4 ====================
         {
           week: 4,
           type: "hunt",
           name: "Неделя 4",
           tiers: [
+            // --- Тир 1 ---
             {
               tier: 1,
               powerRequired: null,
@@ -415,32 +520,40 @@ const CATACOMBS_DATA = {
                     { hp: 280, points: 7 },
                     { hp: 560, points: 13 },
                     { hp: 1120, points: 23 },
-                    null, null, null
-                  ]
+                    null,
+                    null,
+                    null,
+                  ],
                 },
                 {
                   name: "Ратуль Разрушитель",
                   race: "—",
                   icon: "images/w4_t1_m2.png",
                   gradations: [
-                    null, null,
+                    null,
+                    null,
                     { hp: 800, points: 16 },
                     { hp: 1600, points: 29 },
-                    null, null
-                  ]
+                    null,
+                    null,
+                  ],
                 },
                 {
                   name: "Ратуль Гнилец",
                   race: "—",
                   icon: "images/w4_t1_m3.png",
                   gradations: [
-                    null, null,
+                    null,
+                    null,
                     { hp: 3200, points: 36 },
-                    null, null, null
-                  ]
-                }
-              ]
+                    null,
+                    null,
+                    null,
+                  ],
+                },
+              ],
             },
+            // --- Тир 2 ---
             {
               tier: 2,
               powerRequired: 150000,
@@ -456,8 +569,8 @@ const CATACOMBS_DATA = {
                     { hp: 35200, points: 748 },
                     { hp: 70400, points: 1321 },
                     { hp: 140800, points: 2331 },
-                    { hp: 281600, points: 4116 }
-                  ]
+                    { hp: 281600, points: 4116 },
+                  ],
                 },
                 {
                   name: "Дракси",
@@ -469,8 +582,8 @@ const CATACOMBS_DATA = {
                     { hp: 38400, points: 623 },
                     { hp: 76800, points: 1100 },
                     { hp: 153600, points: 1943 },
-                    { hp: 307200, points: 3430 }
-                  ]
+                    { hp: 307200, points: 3430 },
+                  ],
                 },
                 {
                   name: "Загрих",
@@ -482,11 +595,12 @@ const CATACOMBS_DATA = {
                     { hp: 52000, points: 873 },
                     { hp: 104000, points: 1541 },
                     { hp: 208000, points: 2720 },
-                    { hp: 416000, points: 4802 }
-                  ]
-                }
-              ]
+                    { hp: 416000, points: 4802 },
+                  ],
+                },
+              ],
             },
+            // --- Тир 3 ---
             {
               tier: 3,
               powerRequired: 1500000,
@@ -502,8 +616,8 @@ const CATACOMBS_DATA = {
                     null,
                     { hp: 2960000, points: 42697 },
                     null,
-                    null
-                  ]
+                    null,
+                  ],
                 },
                 {
                   name: "Вирокс болотный",
@@ -515,8 +629,8 @@ const CATACOMBS_DATA = {
                     { hp: 2000000, points: 42690 },
                     { hp: 4000000, points: 51531 },
                     null,
-                    null
-                  ]
+                    null,
+                  ],
                 },
                 {
                   name: "Токсар обжора",
@@ -528,40 +642,96 @@ const CATACOMBS_DATA = {
                     null,
                     { hp: 740000, points: 22520 },
                     { hp: 1480000, points: 37094 },
-                    null
-                  ]
-                }
-              ]
+                    null,
+                  ],
+                },
+              ],
             },
+            // --- Тир 4 ---
             {
               tier: 4,
               powerRequired: null,
               monsters: [
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
-              ]
-            }
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+              ],
+            },
           ],
           eliteHeroes: [],
           bigBosses: [],
           cannons: [],
-          personalBoss: null
+          personalBoss: null,
         },
+
+        // ==================== НЕДЕЛЯ 5 ====================
         {
           week: 5,
           type: "hunt",
           name: "Неделя 5",
           tiers: [
+            // --- Тир 1 ---
             {
               tier: 1,
               powerRequired: null,
               monsters: [
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
-              ]
+                {
+                  name: "Игнир Хищник",
+                  race: "—",
+                  icon: "images/w5_t1_m1.png",
+                  gradations: [
+                    { hp: 320, points: 5 },
+                    { hp: 640, points: 9 },
+                    { hp: 1280, points: 16 },
+                    null,
+                    null,
+                    null,
+                  ],
+                },
+                {
+                  name: "Фростер Ядовитый",
+                  race: "—",
+                  icon: "images/w5_t1_m2.png",
+                  gradations: [
+                    null,
+                    null,
+                    { hp: 2240, points: 16 },
+                    { hp: 4480, points: 29 },
+                    null,
+                    null,
+                  ],
+                },
+                {
+                  name: "Веномир Изумрудный",
+                  race: "—",
+                  icon: "images/w5_t1_m3.png",
+                  gradations: [
+                    null,
+                    { hp: 960, points: 13 },
+                    { hp: 1920, points: 23 },
+                    null,
+                    null,
+                    null,
+                  ],
+                },
+              ],
             },
+            // --- Тир 2 ---
             {
               tier: 2,
               powerRequired: 150000,
@@ -577,8 +747,8 @@ const CATACOMBS_DATA = {
                     { hp: 36800, points: 577 },
                     { hp: 73600, points: 1018 },
                     { hp: 147200, points: 1797 },
-                    null
-                  ]
+                    null,
+                  ],
                 },
                 {
                   name: "Зизи Винтик",
@@ -590,8 +760,8 @@ const CATACOMBS_DATA = {
                     { hp: 41600, points: 689 },
                     { hp: 83200, points: 1216 },
                     { hp: 166400, points: 2147 },
-                    { hp: 332800, points: 3790 }
-                  ]
+                    { hp: 332800, points: 3790 },
+                  ],
                 },
                 {
                   name: "Энни Чудачка",
@@ -603,37 +773,70 @@ const CATACOMBS_DATA = {
                     { hp: 45600, points: 820 },
                     { hp: 91200, points: 1447 },
                     { hp: 182400, points: 2555 },
-                    null
-                  ]
-                }
-              ]
+                    null,
+                  ],
+                },
+              ],
             },
+            // --- Тир 3 ---
             {
               tier: 3,
               powerRequired: 1500000,
               powerExact: false,
               monsters: [
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
-              ]
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+              ],
             },
+            // --- Тир 4 ---
             {
               tier: 4,
               powerRequired: null,
               monsters: [
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] },
-                { name: "Нет данных", race: "—", icon: null, gradations: [null,null,null,null,null,null] }
-              ]
-            }
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+                {
+                  name: "Нет данных",
+                  race: "—",
+                  icon: null,
+                  gradations: [null, null, null, null, null, null],
+                },
+              ],
+            },
           ],
           eliteHeroes: [],
           bigBosses: [],
           cannons: [],
-          personalBoss: null
-        }
-      ]
-    }
-  ]
+          personalBoss: null,
+        },
+        // ==================== КОНЕЦ НЕДЕЛИ 5 ====================
+      ],
+    },
+  ],
 };
