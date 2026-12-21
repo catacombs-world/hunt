@@ -709,7 +709,7 @@ const CATACOMBS_DATA = {
                   icon: "images/w5_t1_m2.png",
                   gradations: [
                     null,
-                    null,
+                    { hp: 1120, points: 9 },
                     { hp: 2240, points: 16 },
                     { hp: 4480, points: 29 },
                     null,
