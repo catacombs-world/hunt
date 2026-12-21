@@ -23,7 +23,7 @@ window.OVERVIEW_DATA = [
     subtitle: "Таргус Безумный",
     bigBoss: { name: "Таргус", race: "Зверь", icon: "images/w3_bigboss.png" },
     elite350: { name: "Нет данных", race: "", icon: null },
-    elite75: { name: 'Объект "Термит"', race: "", icon: "images/w3_elite75.png" },
+    elite75: { name: 'Объект "Термит"', race: "Механизм", icon: "images/w3_elite75.png" },
     cannon: { name: "Нет данных", race: "—", icon: null }
   },
   {
