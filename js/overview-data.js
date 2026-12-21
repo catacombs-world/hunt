@@ -11,8 +11,8 @@ window.OVERVIEW_DATA = [
   {
     week: 2,
     title: "Неделя 2",
-    subtitle: "Азмира ужасная",
-    bigBoss: { name: "Нет данных", race: "Нежить", icon: null },
+    subtitle: "Азмира Ужасная",
+    bigBoss: { name: "Азмира Ведьма", race: "Нежить", icon: "images/w2_bigboss.png" },
     elite350: { name: "Нет данных", race: "", icon: null },
     elite75: { name: "Нет данных", race: "", icon: null },
     cannon: { name: "Нет данных", race: "", icon: null }
@@ -21,7 +21,7 @@ window.OVERVIEW_DATA = [
     week: 3,
     title: "Неделя 3",
     subtitle: "Таргус Безумный",
-    bigBoss: { name: "Нет данных", race: "Зверь", icon: null },
+    bigBoss: { name: "Таргус", race: "Зверь", icon: "images/w3_bigboss.png" },
     elite350: { name: "Нет данных", race: "", icon: null },
     elite75: { name: "Нет данных", race: "", icon: null },
     cannon: { name: "Нет данных", race: "", icon: null }
@@ -30,7 +30,7 @@ window.OVERVIEW_DATA = [
     week: 4,
     title: "Неделя 4",
     subtitle: "Граггорн Свирепый",
-    bigBoss: { name: "Нет данных", race: "Дракон", icon: null },
+    bigBoss: { name: "Граггорн", race: "Дракон", icon: "images/w4_bigboss.png" },
     elite350: { name: "Нет данных", race: "", icon: null },
     elite75: { name: "Нет данных", race: "", icon: null },
     cannon: { name: "Нет данных", race: "", icon: null }
@@ -38,8 +38,8 @@ window.OVERVIEW_DATA = [
   {
     week: 5,
     title: "Неделя 5",
-    subtitle: "Обычная",
-    bigBoss: { name: "Нет данных", race: "Гном", icon: null },
+    subtitle: "Хельгарда Железная",
+    bigBoss: { name: "Хельгарда", race: "Гном", icon: "images/w5_bigboss.png" },
     elite350: { name: "Нет данных", race: "", icon: null },
     elite75: { name: "Нет данных", race: "", icon: null },
     cannon: { name: "Нет данных", race: "", icon: null }
