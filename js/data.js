@@ -747,7 +747,7 @@ const CATACOMBS_DATA = {
                     { hp: 36800, points: 577 },
                     { hp: 73600, points: 1018 },
                     { hp: 147200, points: 1797 },
-                    null,
+                    { hp: 294400, points: 3172 },
                   ],
                 },
                 {
@@ -773,7 +773,7 @@ const CATACOMBS_DATA = {
                     { hp: 45600, points: 820 },
                     { hp: 91200, points: 1447 },
                     { hp: 182400, points: 2555 },
-                    null,
+                    { hp: 364800, points: 4510 },
                   ],
                 },
               ],
