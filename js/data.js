@@ -789,10 +789,10 @@ const CATACOMBS_DATA = {
                   race: "Дварф",
                   icon: null,
                   gradations: [
-                    null,
                     { hp: 210000, points: 8200 },
                     { hp: 420000, points: 13507 },
                     { hp: 840000, points: 22248 },
+                    null,
                     null,
                     null,
                   ],
