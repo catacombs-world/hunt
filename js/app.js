@@ -6,22 +6,9 @@
   let mobileWeekIndex = 0;
   let mobileTierIndex = 0;
 
-  /* ---------- Общие ---------- */
-
   function formatNumber(n) {
     if (n === null || n === undefined) return "";
     return n.toLocaleString("ru-RU");
-  }
-
-  function sortMonstersAsc(monsters) {
-    return [...monsters].sort((a, b) => {
-      const getBaseHp = (m) => {
-        if (!m || !m.gradations) return Infinity;
-        const first = m.gradations.find(g => g && g.hp !== null && g.hp !== undefined);
-        return first ? first.hp : Infinity;
-      };
-      return getBaseHp(a) - getBaseHp(b);
-    });
   }
 
   function getWeekData(weekIndex) {
@@ -198,6 +185,7 @@
 
     grads.forEach((g, idx) => {
       const tr = document.createElement("tr");
+
       const tdNum = document.createElement("td");
       tdNum.textContent = idx + 1;
 
@@ -257,8 +245,7 @@
       const grid = document.createElement("div");
       grid.className = "monsters-grid";
 
-      const sorted = sortMonstersAsc(tierData.monsters || []);
-      sorted.forEach(m => grid.appendChild(renderMonsterCard(m)));
+      (tierData.monsters || []).forEach(m => grid.appendChild(renderMonsterCard(m)));
 
       block.appendChild(header);
       block.appendChild(grid);
@@ -449,7 +436,6 @@
     const overviewItem = overview.find(o => o.week === weekNumber) || {};
     const weekData = getWeekData(mobileWeekIndex);
 
-    // Заголовок недели
     const head = document.createElement("div");
     head.className = "m-week-head";
 
@@ -464,7 +450,6 @@
     head.appendChild(sub);
     mContent.appendChild(head);
 
-    // Главные цели
     const titleTargets = document.createElement("div");
     titleTargets.className = "m-section-title";
     titleTargets.textContent = "Главное на неделе";
@@ -505,7 +490,6 @@
     bossCard.appendChild(bossBody);
     mContent.appendChild(bossCard);
 
-    // 3 карточки: 350кк, 7.5кк, Пушка
     const subGrid = document.createElement("div");
     subGrid.className = "m-sub-grid";
     subGrid.appendChild(renderMobileMiniCard("Элитка 350кк", overviewItem.elite350));
@@ -513,7 +497,6 @@
     subGrid.appendChild(renderMobileMiniCard("Пушка", overviewItem.cannon));
     mContent.appendChild(subGrid);
 
-    // Мобы
     const titleMonsters = document.createElement("div");
     titleMonsters.className = "m-section-title";
     titleMonsters.textContent = "Мобы по тирам";
@@ -561,14 +544,11 @@
       empty.textContent = "Данные по этому тиру пока не внесены.";
       list.appendChild(empty);
     } else {
-      const sorted = sortMonstersAsc(tierData.monsters || []);
-      sorted.forEach(m => list.appendChild(renderMobileMonster(m)));
+      (tierData.monsters || []).forEach(m => list.appendChild(renderMobileMonster(m)));
     }
 
     mContent.appendChild(list);
   }
-
-  /* ---------- Запуск ---------- */
 
   function renderAll() {
     renderDesktop();
