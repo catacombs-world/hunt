@@ -22,9 +22,9 @@ window.OVERVIEW_DATA = [
     title: "Неделя 3",
     subtitle: "Таргус Безумный",
     bigBoss: { name: "Таргус", race: "Зверь", icon: "images/w3_bigboss.png" },
-    elite350: { name: "Нет данных", race: "", icon: null },
+    elite350: { name: 'Объект "Бастион"', race: "Механизм", icon: "images/w3_elite350.png" },
     elite75: { name: 'Объект "Термит"', race: "Механизм", icon: "images/w3_elite75.png" },
-    cannon: { name: "Нет данных", race: "—", icon: null }
+    cannon: { name: "Фотон", race: "—", icon: "images/w3_cannon.png" }
   },
   {
     week: 4,
