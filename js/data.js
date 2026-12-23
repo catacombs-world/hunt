@@ -721,7 +721,7 @@ const CATACOMBS_DATA = {
                   race: "—",
                   icon: "images/w5_t1_m3.png",
                   gradations: [
-                    null,
+                    { hp: 480, points: 7 },
                     { hp: 960, points: 13 },
                     { hp: 1920, points: 23 },
                     { hp: 3840, points: 41 },
