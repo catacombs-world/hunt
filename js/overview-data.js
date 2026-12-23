@@ -33,7 +33,7 @@ window.OVERVIEW_DATA = [
     bigBoss: { name: "Граггорн", race: "Дракон", icon: "images/w4_bigboss.png" },
     elite350: { name: "Нет данных", race: "", icon: null },
     elite75: { name: "Нет данных", race: "", icon: null },
-    cannon: { name: "Нет данных", race: "—", icon: null }
+    cannon: { name: "Стальная оса", race: "—", icon: "images/w4_cannon.png" }
   },
   {
     week: 5,
