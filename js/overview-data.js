@@ -15,7 +15,7 @@ window.OVERVIEW_DATA = [
     bigBoss: { name: "Азмира Ведьма", race: "Нежить", icon: "images/w2_bigboss.png" },
     elite350: { name: "Нет данных", race: "", icon: null },
     elite75: { name: "Нет данных", race: "", icon: null },
-    cannon: { name: "Нет данных", race: "—", icon: null }
+    cannon: { name: "Громм", race: "—", icon: "images/w2_cannon.png" }
   },
   {
     week: 3,
