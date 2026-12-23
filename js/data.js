@@ -724,7 +724,7 @@ const CATACOMBS_DATA = {
                     null,
                     { hp: 960, points: 13 },
                     { hp: 1920, points: 23 },
-                    null,
+                    { hp: 3840, points: 41 },
                     null,
                     null,
                   ],
