@@ -269,7 +269,7 @@ const CATACOMBS_DATA = {
             {
               tier: 3,
               powerRequired: 1500000,
-              powerExact: false,
+              powerExact: true,
               monsters: [
                 {
                   name: "Нет данных",
